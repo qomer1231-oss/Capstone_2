@@ -12,7 +12,7 @@ work in prog..
 ***Key findings:***
 work in prog..
 
-***Business Recommendation***
+***Business Recommendation:***
 work in prog..
 
 **Project Files:**
