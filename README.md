@@ -33,3 +33,9 @@ This capstone revolves around reading, cleaning, and analyzing data for EmporiUm
 - Products.csv
 - StoreDetail.csv
 - StoreSales.csv
+
+**Recording**
+[https://youtu.be/q8AczpOmMZM](url)
+
+
+
